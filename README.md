@@ -38,3 +38,9 @@ The following controls are bound in-game, for gameplay and testing
 | S                  | Slow Down           |
 | Right Click        | Shoot               |
 <br>
+
+## 📽️Gameplay footage
+<td> <img src = <img width="426" height="240" alt="Video Project 16" src="https://github.com/user-attachments/assets/78c08a48-144f-40dc-848d-3eaa7e18269e"/>
+</td>
+
+<br>
