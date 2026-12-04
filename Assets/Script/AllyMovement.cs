@@ -41,7 +41,7 @@ public class AllyMovement : MonoBehaviour
     private ShipState currentState;
 
     [SerializeField] private Transform currentEnemy;
-    private float detectionRadius = 280f;                                          
+    private float detectionRadius = 300f;                                                 
 
     public bool combatMode = false;
 
@@ -60,6 +60,10 @@ public class AllyMovement : MonoBehaviour
 
     void FixedUpdate()
     {
+        if(GameManager.Instance.isOver == true)
+        {
+            GetComponent<TrailRenderer>().enabled = false;  
+        }
         //CheckCombatState();
         if (combatMode == true)
         {
@@ -125,7 +129,7 @@ public class AllyMovement : MonoBehaviour
                 if (Vector2.Distance(currentEnemy.position, transform.position) <= distanceToStop + distanceToStop)
                 {
                     float angle = Mathf.Atan2(direction.y, direction.x) * Mathf.Rad2Deg;
-                    transform.rotation = Quaternion.Lerp(transform.rotation, Quaternion.Euler(0, 0, angle), 5f * Time.deltaTime);
+                    transform.rotation = Quaternion.Lerp(transform.rotation, Quaternion.Euler(0, 0, angle), rotationSpeed * Time.deltaTime);
                     // Debug.Log("Distance to Stop " + distanceToStop);
                     moveSpeed = 0;
                     Shoot();
@@ -136,7 +140,7 @@ public class AllyMovement : MonoBehaviour
             if (Vector2.Distance(currentEnemy.position, transform.position) <= distanceToStop)
             {
                 float angle = Mathf.Atan2(direction.y, direction.x) * Mathf.Rad2Deg;
-                transform.rotation = Quaternion.Lerp(transform.rotation, Quaternion.Euler(0, 0, angle), 5f * Time.deltaTime);
+                transform.rotation = Quaternion.Lerp(transform.rotation, Quaternion.Euler(0, 0, angle), rotationSpeed * Time.deltaTime);
                 // Debug.Log("Distance to Stop " + distanceToStop);
                 moveSpeed = 0;
                 Shoot();

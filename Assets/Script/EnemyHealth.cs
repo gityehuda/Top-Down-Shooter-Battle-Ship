@@ -23,7 +23,7 @@ public class EnemyHealth : MonoBehaviour
     {
         if (collision.gameObject.tag == "Bullet")
         {
-            currentHealth--;
+            currentHealth = currentHealth - 0.5f;
             Debug.Log("enemy hit");
         }
     }

@@ -28,4 +28,9 @@ public class SceneChange : MonoBehaviour
         sceneName = battleName;                 
     }
 
+    public void Quit()
+    {
+        Application.Quit();                     
+    }
+
 }

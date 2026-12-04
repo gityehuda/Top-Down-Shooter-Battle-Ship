@@ -7,20 +7,23 @@ using UnityEngine.SceneManagement;
 
 public class GameManager : MonoBehaviour
 {
+    private static GameManager instance = new GameManager();
     public GameObject player;
     public bool isPaused;
     private float playerHealth;
-    public GameObject gameoverScreen;
+    public GameObject gameoverScreen;   
     public GameObject missionsuccessScreen;
     public TMP_Text totalEnemyPanel;
     [SerializeField] private GameObject settingPanel;
     [SerializeField] private Transform TopEnemy;
     [SerializeField] private Transform BottomEnemy;
+    public static GameManager Instance => instance;
+    public bool isOver = false;
     // Start is called before the first frame update
     private string sceneName;
     void Start()
     {
-       
+         
        
     }
 
@@ -28,10 +31,13 @@ public class GameManager : MonoBehaviour
     void Update()
     {
         //sceneName = SceneManager.GetActiveScene().name;
-        playerHealth = player.GetComponent<PlayerController>().health;
-        if(playerHealth <= 0)
+        if (player != null)
         {
-            GameOver();
+            playerHealth = player.GetComponent<PlayerController>().health;
+            if (playerHealth <= 0)
+            {
+                GameOver();
+            }
         }
         if(TopEnemy.childCount <= 0  && BottomEnemy.childCount <= 0)
         {
@@ -68,6 +74,8 @@ public class GameManager : MonoBehaviour
     {
 
         missionsuccessScreen.SetActive(true);       
+        isOver = true;      
+        Time.timeScale = 0f;                        
     }
 
 
@@ -83,6 +91,11 @@ public class GameManager : MonoBehaviour
         float TotalEnemy = bottomenemy + topenemy;      
 
         return TotalEnemy;  
+    }
+
+    public void Exit()
+    {
+        Application.Quit();                     
     }
 
 }

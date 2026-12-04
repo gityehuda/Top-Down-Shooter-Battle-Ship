@@ -1031,8 +1031,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   allyColumn: 
-  moveSpeed: 80
-  rotationSpeed: 40
+  moveSpeed: 60
+  rotationSpeed: 1
   leader: {fileID: 0}
   fleetLeader: {fileID: 0}
   fireRate: 3

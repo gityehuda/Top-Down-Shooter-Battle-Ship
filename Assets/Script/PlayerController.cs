@@ -24,6 +24,7 @@ public class PlayerController : MonoBehaviour
     public Slider turningSpeedInfo;
     public Slider decelerationRateInfo;
     private float maxSpeed = 100f;
+
    // [SerializeField] private TMP_Text reloadText;
 
     Vector2 moveDirection;
@@ -50,6 +51,10 @@ public class PlayerController : MonoBehaviour
         moveSpeed = movingSpeedInfo.value;  
         turningSpeed = turningSpeedInfo.value;  
         decelerationRate = decelerationRateInfo.value;              
+        if(GameManager.Instance.isOver == true)
+        {
+            GetComponent<TrailRenderer>().enabled = false;  
+        }
 
     }
     bool isMoved = false;
@@ -85,7 +90,7 @@ public class PlayerController : MonoBehaviour
             isMoved = false;                
 
         }
-        rb2d.velocity = Vector2.ClampMagnitude(rb2d.velocity, maxSpeed);
+        rb2d.velocity = Vector2.ClampMagnitude(rb2d.velocity, moveSpeed);
     }
 
     private void Attack()

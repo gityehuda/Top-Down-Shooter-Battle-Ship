@@ -1,6 +1,7 @@
 using System.Collections;
 using System.Collections.Generic;
 using UnityEngine;
+using UnityEngine.SceneManagement;
 
 public class BackButton : MonoBehaviour
 {
@@ -25,29 +26,36 @@ public class BackButton : MonoBehaviour
 
     public void BackFunction()
     {
-        if (CampaignSelectionSelect.activeSelf == true)
+      
+        if (MissionSelect.activeSelf == true)
         {
             changeScene.sceneName = "Main Menu";
             changeScene.ChangeScene();
         }
-        else if (MissionSelect.activeSelf == true)
+        else if (preparation1.activeSelf == true && CampaignMissionSelect.activeSelf == false)
         {
-            CampaignSelectionSelect.SetActive(true);
-            MissionSelect.SetActive(false);
-        }
-
-        if (preparation1.activeSelf == true && CampaignMissionSelect.activeSelf == false)
-        {
-            MissionSelect.SetActive(true);
+            
             preparation1.SetActive(false);
             CampaignSelectionSelect.SetActive(false);      
             CampaignMissionSelect.SetActive(true);     
+            MissionSelect.SetActive(true);
         }
         else if (preparation2.activeSelf == true)
         {
             preparation1.SetActive(true);
             preparation2.SetActive(false);
         }
+
+       
+
+    }
+
+    public void BackButtonInMainMenu()
+    {
+ 
+            changeScene.sceneName = "TitleScreen";
+            changeScene.ChangeScene();
+               
     }
 
 }

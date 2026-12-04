@@ -135,6 +135,7 @@ MonoBehaviour:
   firePoint: {fileID: 7774945684741270881}
   fireForce: 20
   MuzzleEffect: {fileID: 1792796487220933299, guid: 814cd2bd6fd696e4ebb5d2423cb41e3d, type: 3}
+  animator: {fileID: 0}
 --- !u!114 &5656555345428330796
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -251,6 +252,7 @@ MonoBehaviour:
   firePoint: {fileID: 6958503807771061457}
   fireForce: 20
   MuzzleEffect: {fileID: 1792796487220933299, guid: 814cd2bd6fd696e4ebb5d2423cb41e3d, type: 3}
+  animator: {fileID: 0}
 --- !u!114 &6783652850145444035
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -367,6 +369,7 @@ MonoBehaviour:
   firePoint: {fileID: 5294295664120216961}
   fireForce: 20
   MuzzleEffect: {fileID: 1792796487220933299, guid: 814cd2bd6fd696e4ebb5d2423cb41e3d, type: 3}
+  animator: {fileID: 0}
 --- !u!114 &1995958849072102401
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -638,6 +641,7 @@ MonoBehaviour:
   firePoint: {fileID: 2199365429791465024}
   fireForce: 20
   MuzzleEffect: {fileID: 1792796487220933299, guid: 814cd2bd6fd696e4ebb5d2423cb41e3d, type: 3}
+  animator: {fileID: 0}
 --- !u!114 &2549302118780672590
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -785,6 +789,7 @@ MonoBehaviour:
   firePoint: {fileID: 7455531157732366499}
   fireForce: 20
   MuzzleEffect: {fileID: 1792796487220933299, guid: 814cd2bd6fd696e4ebb5d2423cb41e3d, type: 3}
+  animator: {fileID: 0}
 --- !u!114 &5506570685357785283
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1038,6 +1043,7 @@ MonoBehaviour:
   firePoint: {fileID: 2383453025444356561}
   fireForce: 20
   MuzzleEffect: {fileID: 1792796487220933299, guid: 814cd2bd6fd696e4ebb5d2423cb41e3d, type: 3}
+  animator: {fileID: 0}
 --- !u!114 &7478340191925444243
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1185,6 +1191,7 @@ MonoBehaviour:
   firePoint: {fileID: 2213132485487707185}
   fireForce: 20
   MuzzleEffect: {fileID: 1792796487220933299, guid: 814cd2bd6fd696e4ebb5d2423cb41e3d, type: 3}
+  animator: {fileID: 0}
 --- !u!114 &90073833642665636
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1301,6 +1308,7 @@ MonoBehaviour:
   firePoint: {fileID: 5500109161260129175}
   fireForce: 20
   MuzzleEffect: {fileID: 1792796487220933299, guid: 814cd2bd6fd696e4ebb5d2423cb41e3d, type: 3}
+  animator: {fileID: 0}
 --- !u!114 &6197969221064754197
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1479,6 +1487,7 @@ MonoBehaviour:
   firePoint: {fileID: 1867122728184023829}
   fireForce: 20
   MuzzleEffect: {fileID: 1792796487220933299, guid: 814cd2bd6fd696e4ebb5d2423cb41e3d, type: 3}
+  animator: {fileID: 0}
 --- !u!114 &2834654572093390914
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1657,6 +1666,7 @@ MonoBehaviour:
   firePoint: {fileID: 6452563808341617090}
   fireForce: 20
   MuzzleEffect: {fileID: 1792796487220933299, guid: 814cd2bd6fd696e4ebb5d2423cb41e3d, type: 3}
+  animator: {fileID: 0}
 --- !u!114 &1122898546396754776
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1804,6 +1814,7 @@ MonoBehaviour:
   firePoint: {fileID: 375467313084492526}
   fireForce: 20
   MuzzleEffect: {fileID: 1792796487220933299, guid: 814cd2bd6fd696e4ebb5d2423cb41e3d, type: 3}
+  animator: {fileID: 0}
 --- !u!114 &9001603291485677921
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1920,6 +1931,7 @@ MonoBehaviour:
   firePoint: {fileID: 6038236656352277010}
   fireForce: 20
   MuzzleEffect: {fileID: 1792796487220933299, guid: 814cd2bd6fd696e4ebb5d2423cb41e3d, type: 3}
+  animator: {fileID: 0}
 --- !u!114 &8432574085571875574
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -2036,6 +2048,7 @@ MonoBehaviour:
   firePoint: {fileID: 8918896492263785041}
   fireForce: 20
   MuzzleEffect: {fileID: 1792796487220933299, guid: 814cd2bd6fd696e4ebb5d2423cb41e3d, type: 3}
+  animator: {fileID: 0}
 --- !u!114 &1644805863153202239
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -2183,6 +2196,7 @@ MonoBehaviour:
   firePoint: {fileID: 7824027340061756880}
   fireForce: 20
   MuzzleEffect: {fileID: 1792796487220933299, guid: 814cd2bd6fd696e4ebb5d2423cb41e3d, type: 3}
+  animator: {fileID: 0}
 --- !u!114 &1155309882848096714
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -2299,6 +2313,7 @@ MonoBehaviour:
   firePoint: {fileID: 7546338513852724031}
   fireForce: 20
   MuzzleEffect: {fileID: 1792796487220933299, guid: 814cd2bd6fd696e4ebb5d2423cb41e3d, type: 3}
+  animator: {fileID: 0}
 --- !u!114 &5095859973318114923
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -2415,6 +2430,7 @@ MonoBehaviour:
   firePoint: {fileID: 9024336099110855952}
   fireForce: 20
   MuzzleEffect: {fileID: 1792796487220933299, guid: 814cd2bd6fd696e4ebb5d2423cb41e3d, type: 3}
+  animator: {fileID: 0}
 --- !u!114 &3581648640491804494
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -2531,6 +2547,7 @@ MonoBehaviour:
   firePoint: {fileID: 1412696527540487090}
   fireForce: 20
   MuzzleEffect: {fileID: 1792796487220933299, guid: 814cd2bd6fd696e4ebb5d2423cb41e3d, type: 3}
+  animator: {fileID: 0}
 --- !u!114 &3863520799406479761
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -2771,6 +2788,7 @@ MonoBehaviour:
   firePoint: {fileID: 4502447919311258488}
   fireForce: 20
   MuzzleEffect: {fileID: 1792796487220933299, guid: 814cd2bd6fd696e4ebb5d2423cb41e3d, type: 3}
+  animator: {fileID: 0}
 --- !u!114 &1769105612865846693
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -2918,6 +2936,7 @@ MonoBehaviour:
   firePoint: {fileID: 4158238362641224885}
   fireForce: 20
   MuzzleEffect: {fileID: 1792796487220933299, guid: 814cd2bd6fd696e4ebb5d2423cb41e3d, type: 3}
+  animator: {fileID: 0}
 --- !u!114 &3294205491182553544
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -3034,6 +3053,7 @@ MonoBehaviour:
   firePoint: {fileID: 9166823826101348881}
   fireForce: 20
   MuzzleEffect: {fileID: 1792796487220933299, guid: 814cd2bd6fd696e4ebb5d2423cb41e3d, type: 3}
+  animator: {fileID: 0}
 --- !u!114 &7586086595780206282
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -3150,6 +3170,7 @@ MonoBehaviour:
   firePoint: {fileID: 1281770316303111159}
   fireForce: 20
   MuzzleEffect: {fileID: 1792796487220933299, guid: 814cd2bd6fd696e4ebb5d2423cb41e3d, type: 3}
+  animator: {fileID: 0}
 --- !u!114 &4351554500786416442
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -3328,6 +3349,7 @@ MonoBehaviour:
   firePoint: {fileID: 8165269589390796871}
   fireForce: 20
   MuzzleEffect: {fileID: 1792796487220933299, guid: 814cd2bd6fd696e4ebb5d2423cb41e3d, type: 3}
+  animator: {fileID: 0}
 --- !u!114 &263108204564494499
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -3661,6 +3683,7 @@ MonoBehaviour:
   firePoint: {fileID: 3660615675232855619}
   fireForce: 20
   MuzzleEffect: {fileID: 1792796487220933299, guid: 814cd2bd6fd696e4ebb5d2423cb41e3d, type: 3}
+  animator: {fileID: 0}
 --- !u!114 &46564382710869866
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -3808,6 +3831,7 @@ MonoBehaviour:
   firePoint: {fileID: 8547817862321141708}
   fireForce: 20
   MuzzleEffect: {fileID: 1792796487220933299, guid: 814cd2bd6fd696e4ebb5d2423cb41e3d, type: 3}
+  animator: {fileID: 0}
 --- !u!114 &8688858887244443689
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -3986,6 +4010,7 @@ MonoBehaviour:
   firePoint: {fileID: 4774269695073147772}
   fireForce: 20
   MuzzleEffect: {fileID: 1792796487220933299, guid: 814cd2bd6fd696e4ebb5d2423cb41e3d, type: 3}
+  animator: {fileID: 0}
 --- !u!114 &1446205074581823293
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -4195,6 +4220,7 @@ MonoBehaviour:
   firePoint: {fileID: 5134857744304834097}
   fireForce: 20
   MuzzleEffect: {fileID: 1792796487220933299, guid: 814cd2bd6fd696e4ebb5d2423cb41e3d, type: 3}
+  animator: {fileID: 0}
 --- !u!114 &3147886437876242399
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -4311,6 +4337,7 @@ MonoBehaviour:
   firePoint: {fileID: 6920724172264936965}
   fireForce: 20
   MuzzleEffect: {fileID: 1792796487220933299, guid: 814cd2bd6fd696e4ebb5d2423cb41e3d, type: 3}
+  animator: {fileID: 0}
 --- !u!114 &4697952117875472
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -4489,6 +4516,7 @@ MonoBehaviour:
   firePoint: {fileID: 8880799762314182749}
   fireForce: 20
   MuzzleEffect: {fileID: 1792796487220933299, guid: 814cd2bd6fd696e4ebb5d2423cb41e3d, type: 3}
+  animator: {fileID: 0}
 --- !u!114 &1712591371215172810
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -4605,6 +4633,7 @@ MonoBehaviour:
   firePoint: {fileID: 8255801824087397613}
   fireForce: 20
   MuzzleEffect: {fileID: 1792796487220933299, guid: 814cd2bd6fd696e4ebb5d2423cb41e3d, type: 3}
+  animator: {fileID: 0}
 --- !u!114 &1651760143249364549
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -4721,6 +4750,7 @@ MonoBehaviour:
   firePoint: {fileID: 6854968646211057670}
   fireForce: 20
   MuzzleEffect: {fileID: 1792796487220933299, guid: 814cd2bd6fd696e4ebb5d2423cb41e3d, type: 3}
+  animator: {fileID: 0}
 --- !u!114 &7543338551431087870
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -4837,6 +4867,7 @@ MonoBehaviour:
   firePoint: {fileID: 4111071793816713195}
   fireForce: 20
   MuzzleEffect: {fileID: 1792796487220933299, guid: 814cd2bd6fd696e4ebb5d2423cb41e3d, type: 3}
+  animator: {fileID: 0}
 --- !u!114 &7641776171006100709
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -4953,6 +4984,7 @@ MonoBehaviour:
   firePoint: {fileID: 3007845843882151408}
   fireForce: 20
   MuzzleEffect: {fileID: 1792796487220933299, guid: 814cd2bd6fd696e4ebb5d2423cb41e3d, type: 3}
+  animator: {fileID: 0}
 --- !u!114 &2427092135447400684
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -5131,6 +5163,7 @@ MonoBehaviour:
   firePoint: {fileID: 8214093146837023867}
   fireForce: 20
   MuzzleEffect: {fileID: 1792796487220933299, guid: 814cd2bd6fd696e4ebb5d2423cb41e3d, type: 3}
+  animator: {fileID: 0}
 --- !u!114 &5645544224404432528
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -5247,6 +5280,7 @@ MonoBehaviour:
   firePoint: {fileID: 9120061783456850311}
   fireForce: 20
   MuzzleEffect: {fileID: 1792796487220933299, guid: 814cd2bd6fd696e4ebb5d2423cb41e3d, type: 3}
+  animator: {fileID: 0}
 --- !u!114 &6924975072381053974
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -5363,6 +5397,7 @@ MonoBehaviour:
   firePoint: {fileID: 7149516134349553163}
   fireForce: 20
   MuzzleEffect: {fileID: 1792796487220933299, guid: 814cd2bd6fd696e4ebb5d2423cb41e3d, type: 3}
+  animator: {fileID: 0}
 --- !u!114 &6554704560634305962
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -5479,6 +5514,7 @@ MonoBehaviour:
   firePoint: {fileID: 9211586319116129790}
   fireForce: 20
   MuzzleEffect: {fileID: 1792796487220933299, guid: 814cd2bd6fd696e4ebb5d2423cb41e3d, type: 3}
+  animator: {fileID: 0}
 --- !u!114 &9007241918344296503
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -5595,6 +5631,7 @@ MonoBehaviour:
   firePoint: {fileID: 9143679449698596741}
   fireForce: 20
   MuzzleEffect: {fileID: 1792796487220933299, guid: 814cd2bd6fd696e4ebb5d2423cb41e3d, type: 3}
+  animator: {fileID: 0}
 --- !u!114 &1490768422285490985
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -5773,6 +5810,7 @@ MonoBehaviour:
   firePoint: {fileID: 6807080130780062033}
   fireForce: 20
   MuzzleEffect: {fileID: 1792796487220933299, guid: 814cd2bd6fd696e4ebb5d2423cb41e3d, type: 3}
+  animator: {fileID: 0}
 --- !u!114 &8444986564893899540
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -5889,6 +5927,7 @@ MonoBehaviour:
   firePoint: {fileID: 8753375937347895301}
   fireForce: 20
   MuzzleEffect: {fileID: 1792796487220933299, guid: 814cd2bd6fd696e4ebb5d2423cb41e3d, type: 3}
+  animator: {fileID: 0}
 --- !u!114 &3025672249403332707
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -6036,6 +6075,7 @@ MonoBehaviour:
   firePoint: {fileID: 5042138291944724328}
   fireForce: 20
   MuzzleEffect: {fileID: 1792796487220933299, guid: 814cd2bd6fd696e4ebb5d2423cb41e3d, type: 3}
+  animator: {fileID: 0}
 --- !u!114 &4946573246793879560
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -6214,6 +6254,7 @@ MonoBehaviour:
   firePoint: {fileID: 6661480966015342365}
   fireForce: 20
   MuzzleEffect: {fileID: 1792796487220933299, guid: 814cd2bd6fd696e4ebb5d2423cb41e3d, type: 3}
+  animator: {fileID: 0}
 --- !u!114 &1421568514609879134
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -6423,6 +6464,7 @@ MonoBehaviour:
   firePoint: {fileID: 1763888969979962290}
   fireForce: 20
   MuzzleEffect: {fileID: 1792796487220933299, guid: 814cd2bd6fd696e4ebb5d2423cb41e3d, type: 3}
+  animator: {fileID: 0}
 --- !u!114 &4292086499815330048
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -6570,6 +6612,7 @@ MonoBehaviour:
   firePoint: {fileID: 329776148498798176}
   fireForce: 20
   MuzzleEffect: {fileID: 1792796487220933299, guid: 814cd2bd6fd696e4ebb5d2423cb41e3d, type: 3}
+  animator: {fileID: 0}
 --- !u!114 &3814893119075354818
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -6686,6 +6729,7 @@ MonoBehaviour:
   firePoint: {fileID: 5047906162470406565}
   fireForce: 20
   MuzzleEffect: {fileID: 1792796487220933299, guid: 814cd2bd6fd696e4ebb5d2423cb41e3d, type: 3}
+  animator: {fileID: 0}
 --- !u!114 &7596927364710675761
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -6802,6 +6846,7 @@ MonoBehaviour:
   firePoint: {fileID: 8352133995734482042}
   fireForce: 20
   MuzzleEffect: {fileID: 1792796487220933299, guid: 814cd2bd6fd696e4ebb5d2423cb41e3d, type: 3}
+  animator: {fileID: 0}
 --- !u!114 &3972914199021588262
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -6918,6 +6963,7 @@ MonoBehaviour:
   firePoint: {fileID: 6928473837919690826}
   fireForce: 20
   MuzzleEffect: {fileID: 1792796487220933299, guid: 814cd2bd6fd696e4ebb5d2423cb41e3d, type: 3}
+  animator: {fileID: 0}
 --- !u!114 &955332360594154059
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -7127,6 +7173,7 @@ MonoBehaviour:
   firePoint: {fileID: 2423110587590237541}
   fireForce: 20
   MuzzleEffect: {fileID: 1792796487220933299, guid: 814cd2bd6fd696e4ebb5d2423cb41e3d, type: 3}
+  animator: {fileID: 0}
 --- !u!114 &7476197347191550887
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -7243,6 +7290,7 @@ MonoBehaviour:
   firePoint: {fileID: 3266847367461904956}
   fireForce: 20
   MuzzleEffect: {fileID: 1792796487220933299, guid: 814cd2bd6fd696e4ebb5d2423cb41e3d, type: 3}
+  animator: {fileID: 0}
 --- !u!114 &5664969446946454557
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -7359,6 +7407,7 @@ MonoBehaviour:
   firePoint: {fileID: 6460444016927930369}
   fireForce: 20
   MuzzleEffect: {fileID: 1792796487220933299, guid: 814cd2bd6fd696e4ebb5d2423cb41e3d, type: 3}
+  animator: {fileID: 0}
 --- !u!114 &1742565033948078270
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -7599,6 +7648,7 @@ MonoBehaviour:
   firePoint: {fileID: 8889317388386368479}
   fireForce: 20
   MuzzleEffect: {fileID: 1792796487220933299, guid: 814cd2bd6fd696e4ebb5d2423cb41e3d, type: 3}
+  animator: {fileID: 0}
 --- !u!114 &3639354458594879250
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -7870,6 +7920,7 @@ MonoBehaviour:
   firePoint: {fileID: 5594582088980312702}
   fireForce: 20
   MuzzleEffect: {fileID: 1792796487220933299, guid: 814cd2bd6fd696e4ebb5d2423cb41e3d, type: 3}
+  animator: {fileID: 0}
 --- !u!114 &5743619412121204870
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -7986,6 +8037,7 @@ MonoBehaviour:
   firePoint: {fileID: 4329145352301152082}
   fireForce: 20
   MuzzleEffect: {fileID: 1792796487220933299, guid: 814cd2bd6fd696e4ebb5d2423cb41e3d, type: 3}
+  animator: {fileID: 0}
 --- !u!114 &2274539646899494821
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -8102,6 +8154,7 @@ MonoBehaviour:
   firePoint: {fileID: 5145360142240787310}
   fireForce: 20
   MuzzleEffect: {fileID: 1792796487220933299, guid: 814cd2bd6fd696e4ebb5d2423cb41e3d, type: 3}
+  animator: {fileID: 0}
 --- !u!114 &7969378903789211181
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -8311,6 +8364,7 @@ MonoBehaviour:
   firePoint: {fileID: 6685850695546565145}
   fireForce: 20
   MuzzleEffect: {fileID: 1792796487220933299, guid: 814cd2bd6fd696e4ebb5d2423cb41e3d, type: 3}
+  animator: {fileID: 0}
 --- !u!114 &8763118685074898132
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -8551,6 +8605,7 @@ MonoBehaviour:
   firePoint: {fileID: 3824144711673942997}
   fireForce: 20
   MuzzleEffect: {fileID: 1792796487220933299, guid: 814cd2bd6fd696e4ebb5d2423cb41e3d, type: 3}
+  animator: {fileID: 0}
 --- !u!114 &7086469603212944318
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -8667,6 +8722,7 @@ MonoBehaviour:
   firePoint: {fileID: 8293975892188941908}
   fireForce: 20
   MuzzleEffect: {fileID: 1792796487220933299, guid: 814cd2bd6fd696e4ebb5d2423cb41e3d, type: 3}
+  animator: {fileID: 0}
 --- !u!114 &11754476013955150
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -8783,6 +8839,7 @@ MonoBehaviour:
   firePoint: {fileID: 3722126777224666596}
   fireForce: 20
   MuzzleEffect: {fileID: 1792796487220933299, guid: 814cd2bd6fd696e4ebb5d2423cb41e3d, type: 3}
+  animator: {fileID: 0}
 --- !u!114 &5076433183740497427
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -8992,6 +9049,7 @@ MonoBehaviour:
   firePoint: {fileID: 8274233406785726939}
   fireForce: 20
   MuzzleEffect: {fileID: 1792796487220933299, guid: 814cd2bd6fd696e4ebb5d2423cb41e3d, type: 3}
+  animator: {fileID: 0}
 --- !u!114 &4027639306102517735
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -9108,6 +9166,7 @@ MonoBehaviour:
   firePoint: {fileID: 7616613909765509241}
   fireForce: 20
   MuzzleEffect: {fileID: 1792796487220933299, guid: 814cd2bd6fd696e4ebb5d2423cb41e3d, type: 3}
+  animator: {fileID: 0}
 --- !u!114 &6877361830783158223
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -9255,6 +9314,7 @@ MonoBehaviour:
   firePoint: {fileID: 3442486171638985133}
   fireForce: 20
   MuzzleEffect: {fileID: 1792796487220933299, guid: 814cd2bd6fd696e4ebb5d2423cb41e3d, type: 3}
+  animator: {fileID: 0}
 --- !u!114 &2264067606899093309
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -9402,6 +9462,7 @@ MonoBehaviour:
   firePoint: {fileID: 5231474317590243127}
   fireForce: 20
   MuzzleEffect: {fileID: 1792796487220933299, guid: 814cd2bd6fd696e4ebb5d2423cb41e3d, type: 3}
+  animator: {fileID: 0}
 --- !u!114 &1012995278005464461
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -9580,6 +9641,7 @@ MonoBehaviour:
   firePoint: {fileID: 8280921681632909112}
   fireForce: 20
   MuzzleEffect: {fileID: 1792796487220933299, guid: 814cd2bd6fd696e4ebb5d2423cb41e3d, type: 3}
+  animator: {fileID: 0}
 --- !u!114 &3246671939582175199
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -9696,6 +9758,7 @@ MonoBehaviour:
   firePoint: {fileID: 418125787101912381}
   fireForce: 20
   MuzzleEffect: {fileID: 1792796487220933299, guid: 814cd2bd6fd696e4ebb5d2423cb41e3d, type: 3}
+  animator: {fileID: 0}
 --- !u!114 &3171865019046051418
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -10007,6 +10070,7 @@ MonoBehaviour:
   firePoint: {fileID: 8691468504886449867}
   fireForce: 20
   MuzzleEffect: {fileID: 1792796487220933299, guid: 814cd2bd6fd696e4ebb5d2423cb41e3d, type: 3}
+  animator: {fileID: 0}
 --- !u!114 &3476479092086493695
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -10154,6 +10218,7 @@ MonoBehaviour:
   firePoint: {fileID: 229111155150218569}
   fireForce: 20
   MuzzleEffect: {fileID: 1792796487220933299, guid: 814cd2bd6fd696e4ebb5d2423cb41e3d, type: 3}
+  animator: {fileID: 0}
 --- !u!114 &7165713744395002519
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -10332,6 +10397,7 @@ MonoBehaviour:
   firePoint: {fileID: 2905765092795941114}
   fireForce: 20
   MuzzleEffect: {fileID: 1792796487220933299, guid: 814cd2bd6fd696e4ebb5d2423cb41e3d, type: 3}
+  animator: {fileID: 0}
 --- !u!114 &7052394694130761258
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -10574,8 +10640,8 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   allyColumn: 
-  moveSpeed: 50
-  rotationSpeed: 40
+  moveSpeed: 40
+  rotationSpeed: 1
   leader: {fileID: 0}
   fleetLeader: {fileID: 0}
   fireRate: 3
@@ -11054,6 +11120,7 @@ MonoBehaviour:
   firePoint: {fileID: 5820563048082907569}
   fireForce: 20
   MuzzleEffect: {fileID: 1792796487220933299, guid: 814cd2bd6fd696e4ebb5d2423cb41e3d, type: 3}
+  animator: {fileID: 0}
 --- !u!114 &3807428913261865161
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -11201,6 +11268,7 @@ MonoBehaviour:
   firePoint: {fileID: 8997195233708859612}
   fireForce: 20
   MuzzleEffect: {fileID: 1792796487220933299, guid: 814cd2bd6fd696e4ebb5d2423cb41e3d, type: 3}
+  animator: {fileID: 0}
 --- !u!114 &1021482871112533837
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -11317,6 +11385,7 @@ MonoBehaviour:
   firePoint: {fileID: 6302764728120598785}
   fireForce: 20
   MuzzleEffect: {fileID: 1792796487220933299, guid: 814cd2bd6fd696e4ebb5d2423cb41e3d, type: 3}
+  animator: {fileID: 0}
 --- !u!114 &8195706145807056880
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -11464,6 +11533,7 @@ MonoBehaviour:
   firePoint: {fileID: 58651517460286862}
   fireForce: 20
   MuzzleEffect: {fileID: 1792796487220933299, guid: 814cd2bd6fd696e4ebb5d2423cb41e3d, type: 3}
+  animator: {fileID: 0}
 --- !u!114 &8930542988092962805
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -11704,6 +11774,7 @@ MonoBehaviour:
   firePoint: {fileID: 166511153771897319}
   fireForce: 20
   MuzzleEffect: {fileID: 1792796487220933299, guid: 814cd2bd6fd696e4ebb5d2423cb41e3d, type: 3}
+  animator: {fileID: 0}
 --- !u!114 &3261113718345398333
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -11820,6 +11891,7 @@ MonoBehaviour:
   firePoint: {fileID: 5624930846283593449}
   fireForce: 20
   MuzzleEffect: {fileID: 1792796487220933299, guid: 814cd2bd6fd696e4ebb5d2423cb41e3d, type: 3}
+  animator: {fileID: 0}
 --- !u!114 &1301139694244355747
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -11936,6 +12008,7 @@ MonoBehaviour:
   firePoint: {fileID: 2231906166971381660}
   fireForce: 20
   MuzzleEffect: {fileID: 1792796487220933299, guid: 814cd2bd6fd696e4ebb5d2423cb41e3d, type: 3}
+  animator: {fileID: 0}
 --- !u!114 &600195672482368188
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -12052,6 +12125,7 @@ MonoBehaviour:
   firePoint: {fileID: 5528620599520284068}
   fireForce: 20
   MuzzleEffect: {fileID: 1792796487220933299, guid: 814cd2bd6fd696e4ebb5d2423cb41e3d, type: 3}
+  animator: {fileID: 0}
 --- !u!114 &3058089846773061193
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -12199,6 +12273,7 @@ MonoBehaviour:
   firePoint: {fileID: 5449944070956341066}
   fireForce: 20
   MuzzleEffect: {fileID: 1792796487220933299, guid: 814cd2bd6fd696e4ebb5d2423cb41e3d, type: 3}
+  animator: {fileID: 0}
 --- !u!114 &5714507654316829373
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -12346,6 +12421,7 @@ MonoBehaviour:
   firePoint: {fileID: 7750927950002409152}
   fireForce: 20
   MuzzleEffect: {fileID: 1792796487220933299, guid: 814cd2bd6fd696e4ebb5d2423cb41e3d, type: 3}
+  animator: {fileID: 0}
 --- !u!114 &2751967302418680487
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -12462,6 +12538,7 @@ MonoBehaviour:
   firePoint: {fileID: 8889705742422773533}
   fireForce: 20
   MuzzleEffect: {fileID: 1792796487220933299, guid: 814cd2bd6fd696e4ebb5d2423cb41e3d, type: 3}
+  animator: {fileID: 0}
 --- !u!114 &7750044582800411576
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -12578,6 +12655,7 @@ MonoBehaviour:
   firePoint: {fileID: 8478991975962315553}
   fireForce: 20
   MuzzleEffect: {fileID: 1792796487220933299, guid: 814cd2bd6fd696e4ebb5d2423cb41e3d, type: 3}
+  animator: {fileID: 0}
 --- !u!114 &5534908095211036197
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -12694,6 +12772,7 @@ MonoBehaviour:
   firePoint: {fileID: 4789920485795326949}
   fireForce: 20
   MuzzleEffect: {fileID: 1792796487220933299, guid: 814cd2bd6fd696e4ebb5d2423cb41e3d, type: 3}
+  animator: {fileID: 0}
 --- !u!114 &5677290855123148664
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -12903,6 +12982,7 @@ MonoBehaviour:
   firePoint: {fileID: 1925822824514190657}
   fireForce: 20
   MuzzleEffect: {fileID: 1792796487220933299, guid: 814cd2bd6fd696e4ebb5d2423cb41e3d, type: 3}
+  animator: {fileID: 0}
 --- !u!114 &3354927585128344131
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -13050,6 +13130,7 @@ MonoBehaviour:
   firePoint: {fileID: 9107283589368574736}
   fireForce: 20
   MuzzleEffect: {fileID: 1792796487220933299, guid: 814cd2bd6fd696e4ebb5d2423cb41e3d, type: 3}
+  animator: {fileID: 0}
 --- !u!114 &3251471772559241344
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -13166,6 +13247,7 @@ MonoBehaviour:
   firePoint: {fileID: 8435446204985179352}
   fireForce: 20
   MuzzleEffect: {fileID: 1792796487220933299, guid: 814cd2bd6fd696e4ebb5d2423cb41e3d, type: 3}
+  animator: {fileID: 0}
 --- !u!114 &4180674877739877009
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -13282,6 +13364,7 @@ MonoBehaviour:
   firePoint: {fileID: 6379626884690468541}
   fireForce: 20
   MuzzleEffect: {fileID: 1792796487220933299, guid: 814cd2bd6fd696e4ebb5d2423cb41e3d, type: 3}
+  animator: {fileID: 0}
 --- !u!114 &5151169180521360856
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -13398,6 +13481,7 @@ MonoBehaviour:
   firePoint: {fileID: 6635838015411292043}
   fireForce: 20
   MuzzleEffect: {fileID: 1792796487220933299, guid: 814cd2bd6fd696e4ebb5d2423cb41e3d, type: 3}
+  animator: {fileID: 0}
 --- !u!114 &40837879999374497
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -13514,6 +13598,7 @@ MonoBehaviour:
   firePoint: {fileID: 8898091366878712776}
   fireForce: 20
   MuzzleEffect: {fileID: 1792796487220933299, guid: 814cd2bd6fd696e4ebb5d2423cb41e3d, type: 3}
+  animator: {fileID: 0}
 --- !u!114 &1909226338335544941
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -13692,6 +13777,7 @@ MonoBehaviour:
   firePoint: {fileID: 7390021934485926864}
   fireForce: 20
   MuzzleEffect: {fileID: 1792796487220933299, guid: 814cd2bd6fd696e4ebb5d2423cb41e3d, type: 3}
+  animator: {fileID: 0}
 --- !u!114 &3398586430553543043
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -13839,6 +13925,7 @@ MonoBehaviour:
   firePoint: {fileID: 1968380927823978394}
   fireForce: 20
   MuzzleEffect: {fileID: 1792796487220933299, guid: 814cd2bd6fd696e4ebb5d2423cb41e3d, type: 3}
+  animator: {fileID: 0}
 --- !u!114 &1612343388909059539
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -13986,6 +14073,7 @@ MonoBehaviour:
   firePoint: {fileID: 2691363168624629324}
   fireForce: 20
   MuzzleEffect: {fileID: 1792796487220933299, guid: 814cd2bd6fd696e4ebb5d2423cb41e3d, type: 3}
+  animator: {fileID: 0}
 --- !u!114 &8340724720401498572
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -14102,6 +14190,7 @@ MonoBehaviour:
   firePoint: {fileID: 6665775196960992696}
   fireForce: 20
   MuzzleEffect: {fileID: 1792796487220933299, guid: 814cd2bd6fd696e4ebb5d2423cb41e3d, type: 3}
+  animator: {fileID: 0}
 --- !u!114 &7068603835575622426
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -14218,6 +14307,7 @@ MonoBehaviour:
   firePoint: {fileID: 2709022427626397011}
   fireForce: 20
   MuzzleEffect: {fileID: 1792796487220933299, guid: 814cd2bd6fd696e4ebb5d2423cb41e3d, type: 3}
+  animator: {fileID: 0}
 --- !u!114 &1394542436697452077
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -14334,6 +14424,7 @@ MonoBehaviour:
   firePoint: {fileID: 6202957737819881261}
   fireForce: 20
   MuzzleEffect: {fileID: 1792796487220933299, guid: 814cd2bd6fd696e4ebb5d2423cb41e3d, type: 3}
+  animator: {fileID: 0}
 --- !u!114 &7579504709579134810
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -14450,6 +14541,7 @@ MonoBehaviour:
   firePoint: {fileID: 7536938280730912289}
   fireForce: 20
   MuzzleEffect: {fileID: 1792796487220933299, guid: 814cd2bd6fd696e4ebb5d2423cb41e3d, type: 3}
+  animator: {fileID: 0}
 --- !u!114 &2790420053318515012
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -14597,6 +14689,7 @@ MonoBehaviour:
   firePoint: {fileID: 2804468797198082922}
   fireForce: 20
   MuzzleEffect: {fileID: 1792796487220933299, guid: 814cd2bd6fd696e4ebb5d2423cb41e3d, type: 3}
+  animator: {fileID: 0}
 --- !u!114 &2376640847116811063
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -14713,6 +14806,7 @@ MonoBehaviour:
   firePoint: {fileID: 4697122982645253331}
   fireForce: 20
   MuzzleEffect: {fileID: 1792796487220933299, guid: 814cd2bd6fd696e4ebb5d2423cb41e3d, type: 3}
+  animator: {fileID: 0}
 --- !u!114 &3026199321056122897
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -14829,6 +14923,7 @@ MonoBehaviour:
   firePoint: {fileID: 5388114484056885236}
   fireForce: 20
   MuzzleEffect: {fileID: 1792796487220933299, guid: 814cd2bd6fd696e4ebb5d2423cb41e3d, type: 3}
+  animator: {fileID: 0}
 --- !u!114 &4487195070125683070
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -14945,6 +15040,7 @@ MonoBehaviour:
   firePoint: {fileID: 7251183265248941544}
   fireForce: 20
   MuzzleEffect: {fileID: 1792796487220933299, guid: 814cd2bd6fd696e4ebb5d2423cb41e3d, type: 3}
+  animator: {fileID: 0}
 --- !u!114 &6621763832052504991
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -15061,6 +15157,7 @@ MonoBehaviour:
   firePoint: {fileID: 4163050405279864441}
   fireForce: 20
   MuzzleEffect: {fileID: 1792796487220933299, guid: 814cd2bd6fd696e4ebb5d2423cb41e3d, type: 3}
+  animator: {fileID: 0}
 --- !u!114 &470297877126886122
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -15177,6 +15274,7 @@ MonoBehaviour:
   firePoint: {fileID: 7155137838575254592}
   fireForce: 20
   MuzzleEffect: {fileID: 1792796487220933299, guid: 814cd2bd6fd696e4ebb5d2423cb41e3d, type: 3}
+  animator: {fileID: 0}
 --- !u!114 &4158590384897808621
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -15293,6 +15391,7 @@ MonoBehaviour:
   firePoint: {fileID: 7345806731213611926}
   fireForce: 20
   MuzzleEffect: {fileID: 1792796487220933299, guid: 814cd2bd6fd696e4ebb5d2423cb41e3d, type: 3}
+  animator: {fileID: 0}
 --- !u!114 &2032551570830205961
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -15409,6 +15508,7 @@ MonoBehaviour:
   firePoint: {fileID: 602232023289671790}
   fireForce: 20
   MuzzleEffect: {fileID: 1792796487220933299, guid: 814cd2bd6fd696e4ebb5d2423cb41e3d, type: 3}
+  animator: {fileID: 0}
 --- !u!114 &1331058197634364251
 MonoBehaviour:
   m_ObjectHideFlags: 0
