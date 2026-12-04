@@ -1,14 +1,14 @@
-##🔴About
+## 🔴About
 This is Naval Legends, a 2d Top-Down Shooter game that is based around naval history in which the player controls a battleship and eliminate enemies with allies to achieve victory
 <br>
 
-##👤Development Role
+## 👤Development Role
 - Yehuda Ekglecia Manus (Game Programmer)
 - Kean Rafani (Game Artist)
 - Evan Derian Rustam (Game Designer)
 <br>
 
-##📁File Description
+## 📁File Description
 
 ```
 ├── Top-Down-Shooter-Battle-Ship
